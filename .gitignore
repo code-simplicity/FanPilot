@@ -1,0 +1,15 @@
+.DS_Store
+.build
+.swiftpm
+.swiftpm-home
+.swiftpm-cache
+.build-cache
+DerivedData
+.derived-data
+.source-packages
+.idea
+xcuserdata
+*.xcuserstate
+*.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata
+dist

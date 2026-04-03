@@ -1,0 +1,621 @@
+  // !$*UTF8*$!
+  {
+  	archiveVersion = 1;
+  	classes = {
+  	};
+  	objectVersion = 77;
+  	objects = {
+
+  /* Begin PBXBuildFile section */
+  		A1000000000000000000004A /* FanPilotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000022 /* FanPilotApp.swift */; };
+		A1000000000000000000004B /* FanPilotDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000023 /* FanPilotDashboardViewModel.swift */; };
+		A1000000000000000000004C /* SettingsWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000024 /* SettingsWindowView.swift */; };
+		A1000000000000000000004D /* StatusMenuContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025 /* StatusMenuContentView.swift */; };
+		A1000000000000000000004E /* DomainTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000029 /* DomainTypes.swift */; };
+		A1000000000000000000004F /* CoolingPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002A /* CoolingPolicy.swift */; };
+		A10000000000000000000050 /* FanPilotServiceClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002B /* FanPilotServiceClient.swift */; };
+		A10000000000000000000051 /* WireCoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002C /* WireCoder.swift */; };
+		A10000000000000000000052 /* FanPilotXPCServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002D /* FanPilotXPCServiceProtocol.swift */; };
+		A10000000000000000000053 /* AppConfigStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002E /* AppConfigStore.swift */; };
+		A10000000000000000000054 /* FeatureFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002F /* FeatureFlags.swift */; };
+		A10000000000000000000055 /* AppLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000030 /* AppLocalization.swift */; };
+		A10000000000000000000056 /* FanPilotLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000031 /* FanPilotLogger.swift */; };
+		A10000000000000000000057 /* MockDataFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000032 /* MockDataFactory.swift */; };
+		A10000000000000000000058 /* FanPilotPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* FanPilotPresentation.swift */; };
+		A10000000000000000000059 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000034 /* Components.swift */; };
+		A1000000000000000000005A /* FanPilotTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* FanPilotTheme.swift */; };
+		A1000000000000000000005B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000041 /* Assets.xcassets */; };
+		A1000000000000000000005C /* Localizations.json in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000042 /* Localizations.json */; };
+  /* End PBXBuildFile section */
+
+  /* Begin PBXFileReference section */
+  		A10000000000000000000022 /* FanPilotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = apps/FanPilotApp/Sources/FanPilotApp.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000023 /* FanPilotDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = apps/FanPilotApp/Sources/FanPilotDashboardViewModel.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000024 /* SettingsWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = apps/FanPilotApp/Sources/SettingsWindowView.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000025 /* StatusMenuContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = apps/FanPilotApp/Sources/StatusMenuContentView.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000026 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = apps/FanPilotDaemon/Sources/main.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000027 /* FanPilotDaemonService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = apps/FanPilotDaemon/Sources/FanPilotDaemonService.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000028 /* FanPilotDaemon-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = apps/FanPilotDaemon/Sources/FanPilotDaemon-Bridging-Header.h; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000029 /* DomainTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/CoreKit/Sources/CoreKit/Models/DomainTypes.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002A /* CoolingPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/CoreKit/Sources/CoreKit/Policy/CoolingPolicy.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002B /* FanPilotServiceClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/IPCBridge/Sources/IPCBridge/Client/FanPilotServiceClient.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002C /* WireCoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/IPCBridge/Sources/IPCBridge/Models/WireCoder.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002D /* FanPilotXPCServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/IPCBridge/Sources/IPCBridge/Protocols/FanPilotXPCServiceProtocol.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002E /* AppConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/SupportKit/Sources/SupportKit/Config/AppConfigStore.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002F /* FeatureFlags.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/SupportKit/Sources/SupportKit/Flags/FeatureFlags.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000030 /* AppLocalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/SupportKit/Sources/SupportKit/Localization/AppLocalization.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000031 /* FanPilotLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/SupportKit/Sources/SupportKit/Logging/FanPilotLogger.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000032 /* MockDataFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/SupportKit/Sources/SupportKit/Mocks/MockDataFactory.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000033 /* FanPilotPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/SupportKit/Sources/SupportKit/Presentation/FanPilotPresentation.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000034 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/DesignSystem/Sources/DesignSystem/Components/Components.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000035 /* FanPilotTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/DesignSystem/Sources/DesignSystem/Tokens/FanPilotTheme.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000036 /* AppleSMCBridgeAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Bridge/AppleSMCBridgeAdapter.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000037 /* AppleSiliconFanController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Controllers/AppleSiliconFanController.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000038 /* HardwareProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Protocols/HardwareProtocols.swift; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000039 /* IORegProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Providers/IORegProvider.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000003A /* PowerMetricsProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Providers/PowerMetricsProvider.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000003B /* PrivateSMCProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Providers/PrivateSMCProvider.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000003C /* HardwareProfileRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Runtime/HardwareProfileRegistry.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000003D /* MonitoringRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Runtime/MonitoringRuntime.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000003E /* ProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = packages/HardwareKit/Sources/HardwareKit/Runtime/ProcessRunner.swift; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000003F /* AppleSMCBridge.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = packages/HardwareKit/Sources/AppleSMCBridge/AppleSMCBridge.c; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000040 /* AppleSMCBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = packages/HardwareKit/Sources/AppleSMCBridge/include/AppleSMCBridge.h; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000041 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = apps/FanPilotApp/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000042 /* Localizations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = packages/SupportKit/Sources/SupportKit/Resources/Localizations.json; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000043 /* com.combat.FanPilot.daemon.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = apps/FanPilotDaemon/Resources/com.combat.FanPilot.daemon.plist; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000044 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000045 /* Makefile */ = {isa = PBXFileReference; lastKnownFileType = text; path = Makefile; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000046 /* .swiftlint.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = .swiftlint.yml; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000047 /* .swift-format */ = {isa = PBXFileReference; lastKnownFileType = text; path = .swift-format; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000048 /* ARCHITECTURE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = docs/ARCHITECTURE.md; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000049 /* SETUP.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = docs/SETUP.md; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000017 /* FanPilot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = FanPilot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000018 /* FanPilotDaemon */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = FanPilotDaemon; sourceTree = BUILT_PRODUCTS_DIR; };
+  /* End PBXFileReference section */
+
+  /* Begin PBXFrameworksBuildPhase section */
+  		A1000000000000000000000F /* Frameworks */ = {
+  			isa = PBXFrameworksBuildPhase;
+  			buildActionMask = 2147483647;
+  			files = (
+  			);
+  			runOnlyForDeploymentPostprocessing = 0;
+  		};
+  		A10000000000000000000010 /* Frameworks */ = {
+  			isa = PBXFrameworksBuildPhase;
+  			buildActionMask = 2147483647;
+  			files = (
+  			);
+  			runOnlyForDeploymentPostprocessing = 0;
+  		};
+  /* End PBXFrameworksBuildPhase section */
+
+  /* Begin PBXContainerItemProxy section */
+  		A10000000000000000000015 /* PBXContainerItemProxy */ = {
+  			isa = PBXContainerItemProxy;
+  			containerPortal = A1000000000000000000000E /* Project object */;
+  			proxyType = 1;
+  			remoteGlobalIDString = A1000000000000000000000D;
+  			remoteInfo = FanPilotDaemon;
+  		};
+  /* End PBXContainerItemProxy section */
+
+  /* Begin PBXGroup section */
+  		A10000000000000000000001 = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000002 /* Apps */,
+				A10000000000000000000009 /* Packages */,
+				A1000000000000000000000A /* Docs */,
+				A1000000000000000000000B /* Products */,
+				A10000000000000000000044 /* README.md */,
+				A10000000000000000000045 /* Makefile */,
+				A10000000000000000000046 /* .swiftlint.yml */,
+				A10000000000000000000047 /* .swift-format */,
+  			);
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000002 /* Apps */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000003 /* FanPilotApp */,
+  				A10000000000000000000006 /* FanPilotDaemon */,
+  			);
+  			path = apps;
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000003 /* FanPilotApp */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000004 /* Sources */,
+  				A10000000000000000000005 /* Resources */,
+  			);
+  			path = FanPilotApp;
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000004 /* Sources */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000022 /* FanPilotApp.swift */,
+				A10000000000000000000023 /* FanPilotDashboardViewModel.swift */,
+				A10000000000000000000024 /* SettingsWindowView.swift */,
+				A10000000000000000000025 /* StatusMenuContentView.swift */,
+  			);
+  			path = Sources;
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000005 /* Resources */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000041 /* Assets.xcassets */,
+  			);
+  			path = Resources;
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000006 /* FanPilotDaemon */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000007 /* Sources */,
+  				A10000000000000000000008 /* Resources */,
+  			);
+  			path = FanPilotDaemon;
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000007 /* Sources */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000026 /* main.swift */,
+				A10000000000000000000027 /* FanPilotDaemonService.swift */,
+				A10000000000000000000028 /* FanPilotDaemon-Bridging-Header.h */,
+  			);
+  			path = Sources;
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000008 /* Resources */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000043 /* com.combat.FanPilot.daemon.plist */,
+  			);
+  			path = Resources;
+  			sourceTree = "<group>";
+  		};
+  		A10000000000000000000009 /* Packages */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000029 /* DomainTypes.swift */,
+				A1000000000000000000002A /* CoolingPolicy.swift */,
+				A1000000000000000000002B /* FanPilotServiceClient.swift */,
+				A1000000000000000000002C /* WireCoder.swift */,
+				A1000000000000000000002D /* FanPilotXPCServiceProtocol.swift */,
+				A1000000000000000000002E /* AppConfigStore.swift */,
+				A1000000000000000000002F /* FeatureFlags.swift */,
+				A10000000000000000000030 /* AppLocalization.swift */,
+				A10000000000000000000031 /* FanPilotLogger.swift */,
+				A10000000000000000000032 /* MockDataFactory.swift */,
+				A10000000000000000000033 /* FanPilotPresentation.swift */,
+				A10000000000000000000034 /* Components.swift */,
+				A10000000000000000000035 /* FanPilotTheme.swift */,
+				A10000000000000000000036 /* AppleSMCBridgeAdapter.swift */,
+				A10000000000000000000037 /* AppleSiliconFanController.swift */,
+				A10000000000000000000038 /* HardwareProtocols.swift */,
+				A10000000000000000000039 /* IORegProvider.swift */,
+				A1000000000000000000003A /* PowerMetricsProvider.swift */,
+				A1000000000000000000003B /* PrivateSMCProvider.swift */,
+				A1000000000000000000003C /* HardwareProfileRegistry.swift */,
+				A1000000000000000000003D /* MonitoringRuntime.swift */,
+				A1000000000000000000003E /* ProcessRunner.swift */,
+				A1000000000000000000003F /* AppleSMCBridge.c */,
+				A10000000000000000000040 /* AppleSMCBridge.h */,
+  			);
+  			path = packages;
+  			sourceTree = "<group>";
+  		};
+  		A1000000000000000000000A /* Docs */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000048 /* ARCHITECTURE.md */,
+				A10000000000000000000049 /* SETUP.md */,
+  			);
+  			path = docs;
+  			sourceTree = "<group>";
+  		};
+  		A1000000000000000000000B /* Products */ = {
+  			isa = PBXGroup;
+  			children = (
+  				A10000000000000000000017 /* FanPilot.app */,
+  				A10000000000000000000018 /* FanPilotDaemon */,
+  			);
+  			name = Products;
+  			sourceTree = "<group>";
+  		};
+  /* End PBXGroup section */
+
+  /* Begin PBXNativeTarget section */
+  		A1000000000000000000000C /* FanPilotApp */ = {
+  			isa = PBXNativeTarget;
+  			buildConfigurationList = A1000000000000000000001F /* Build configuration list for PBXNativeTarget "FanPilotApp" */;
+  			buildPhases = (
+  				A10000000000000000000011 /* Sources */,
+  				A1000000000000000000000F /* Frameworks */,
+  				A10000000000000000000013 /* Embed FanPilotDaemon */,
+  				A10000000000000000000012 /* Resources */,
+  			);
+  			buildRules = (
+  			);
+  			dependencies = (
+  				A10000000000000000000016 /* PBXTargetDependency */,
+  			);
+  			name = FanPilotApp;
+  			productName = FanPilot;
+  			productReference = A10000000000000000000017 /* FanPilot.app */;
+  			productType = "com.apple.product-type.application";
+  		};
+  		A1000000000000000000000D /* FanPilotDaemon */ = {
+  			isa = PBXNativeTarget;
+  			buildConfigurationList = A10000000000000000000020 /* Build configuration list for PBXNativeTarget "FanPilotDaemon" */;
+  			buildPhases = (
+  				A10000000000000000000014 /* Build FanPilotDaemon */,
+  				A10000000000000000000010 /* Frameworks */,
+  			);
+  			buildRules = (
+  			);
+  			dependencies = (
+  			);
+  			name = FanPilotDaemon;
+  			productName = FanPilotDaemon;
+  			productReference = A10000000000000000000018 /* FanPilotDaemon */;
+  			productType = "com.apple.product-type.tool";
+  		};
+  /* End PBXNativeTarget section */
+
+  /* Begin PBXProject section */
+  		A1000000000000000000000E /* Project object */ = {
+  			isa = PBXProject;
+  			attributes = {
+  				BuildIndependentTargetsInParallel = 1;
+  				LastSwiftUpdateCheck = 2600;
+  				LastUpgradeCheck = 2600;
+  				TargetAttributes = {
+  					A1000000000000000000000C = {
+  						CreatedOnToolsVersion = 26.4;
+  					};
+  					A1000000000000000000000D = {
+  						CreatedOnToolsVersion = 26.4;
+  					};
+  				};
+  			};
+  			buildConfigurationList = A10000000000000000000021 /* Build configuration list for PBXProject "FanPilot" */;
+  			compatibilityVersion = "Xcode 16.0";
+  			developmentRegion = en;
+  			hasScannedForEncodings = 0;
+  			knownRegions = (
+  				en,
+  				Base,
+  				"zh-Hans",
+  			);
+  			mainGroup = A10000000000000000000001;
+  			productRefGroup = A1000000000000000000000B /* Products */;
+  			projectDirPath = "";
+  			projectRoot = "";
+  			targets = (
+  				A1000000000000000000000C /* FanPilotApp */,
+  				A1000000000000000000000D /* FanPilotDaemon */,
+  			);
+  		};
+  /* End PBXProject section */
+
+  /* Begin PBXShellScriptBuildPhase section */
+  		A10000000000000000000013 /* Embed FanPilotDaemon */ = {
+  			isa = PBXShellScriptBuildPhase;
+  			buildActionMask = 2147483647;
+  			files = (
+  			);
+  			inputFileListPaths = (
+  			);
+  			inputPaths = (
+  				"$(BUILT_PRODUCTS_DIR)/FanPilotDaemon",
+  				"$(PROJECT_DIR)/apps/FanPilotDaemon/Resources/com.combat.FanPilot.daemon.plist",
+  			);
+  			name = "Embed FanPilotDaemon";
+  			outputFileListPaths = (
+  			);
+  			outputPaths = (
+  				"$(TARGET_BUILD_DIR)/$(FULL_PRODUCT_NAME)/Contents/MacOS/FanPilotDaemon",
+  				"$(TARGET_BUILD_DIR)/$(FULL_PRODUCT_NAME)/Contents/Library/LaunchDaemons/com.combat.FanPilot.daemon.plist",
+  			);
+  			runOnlyForDeploymentPostprocessing = 0;
+  			shellPath = /bin/sh;
+  			shellScript = "set -e\nAPP_BUNDLE=\"${TARGET_BUILD_DIR}/${FULL_PRODUCT_NAME}\"\nHELPER_DIR=\"${APP_BUNDLE}/Contents/MacOS\"\nDAEMON_DIR=\"${APP_BUNDLE}/Contents/Library/LaunchDaemons\"\nmkdir -p \"${HELPER_DIR}\" \"${DAEMON_DIR}\"\ncp \"${BUILT_PRODUCTS_DIR}/FanPilotDaemon\" \"${HELPER_DIR}/FanPilotDaemon\"\nchmod 755 \"${HELPER_DIR}/FanPilotDaemon\"\nif [ \"${CODE_SIGNING_ALLOWED:-NO}\" = \"YES\" ] && [ -n \"${EXPANDED_CODE_SIGN_IDENTITY:-}\" ]; then\n  /usr/bin/codesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY}\" --timestamp=none \"${HELPER_DIR}/FanPilotDaemon\"\nfi\ncp \"${PROJECT_DIR}/apps/FanPilotDaemon/Resources/com.combat.FanPilot.daemon.plist\" \"${DAEMON_DIR}/com.combat.FanPilot.daemon.plist\"\n";
+  			showEnvVarsInLog = 0;
+  		};
+  		A10000000000000000000014 /* Build FanPilotDaemon */ = {
+  			isa = PBXShellScriptBuildPhase;
+  			buildActionMask = 2147483647;
+  			files = (
+  			);
+  			inputFileListPaths = (
+  			);
+  			inputPaths = (
+				"$(PROJECT_DIR)/apps/FanPilotDaemon/Sources/main.swift",
+				"$(PROJECT_DIR)/apps/FanPilotDaemon/Sources/FanPilotDaemonService.swift",
+				"$(PROJECT_DIR)/packages/CoreKit/Sources/CoreKit/Models/DomainTypes.swift",
+				"$(PROJECT_DIR)/packages/CoreKit/Sources/CoreKit/Policy/CoolingPolicy.swift",
+				"$(PROJECT_DIR)/packages/IPCBridge/Sources/IPCBridge/Client/FanPilotServiceClient.swift",
+				"$(PROJECT_DIR)/packages/IPCBridge/Sources/IPCBridge/Models/WireCoder.swift",
+				"$(PROJECT_DIR)/packages/IPCBridge/Sources/IPCBridge/Protocols/FanPilotXPCServiceProtocol.swift",
+				"$(PROJECT_DIR)/packages/SupportKit/Sources/SupportKit/Config/AppConfigStore.swift",
+				"$(PROJECT_DIR)/packages/SupportKit/Sources/SupportKit/Flags/FeatureFlags.swift",
+				"$(PROJECT_DIR)/packages/SupportKit/Sources/SupportKit/Localization/AppLocalization.swift",
+				"$(PROJECT_DIR)/packages/SupportKit/Sources/SupportKit/Logging/FanPilotLogger.swift",
+				"$(PROJECT_DIR)/packages/SupportKit/Sources/SupportKit/Mocks/MockDataFactory.swift",
+				"$(PROJECT_DIR)/packages/SupportKit/Sources/SupportKit/Presentation/FanPilotPresentation.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Bridge/AppleSMCBridgeAdapter.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Controllers/AppleSiliconFanController.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Protocols/HardwareProtocols.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Providers/IORegProvider.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Providers/PowerMetricsProvider.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Providers/PrivateSMCProvider.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Runtime/HardwareProfileRegistry.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Runtime/MonitoringRuntime.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/HardwareKit/Runtime/ProcessRunner.swift",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/AppleSMCBridge/AppleSMCBridge.c",
+				"$(PROJECT_DIR)/apps/FanPilotDaemon/Sources/FanPilotDaemon-Bridging-Header.h",
+				"$(PROJECT_DIR)/packages/HardwareKit/Sources/AppleSMCBridge/include/AppleSMCBridge.h"
+  			);
+  			name = "Build FanPilotDaemon";
+  			outputFileListPaths = (
+  			);
+  			outputPaths = (
+  				"$(TARGET_BUILD_DIR)/FanPilotDaemon",
+  			);
+  			runOnlyForDeploymentPostprocessing = 0;
+  			shellPath = /bin/sh;
+  			shellScript = "set -euo pipefail\nTOOLCHAIN_BIN=\"${TOOLCHAIN_DIR}/usr/bin\"\nCLANG=\"${TOOLCHAIN_BIN}/clang\"\nSWIFTC=\"${TOOLCHAIN_BIN}/swiftc\"\nTARGET_ARCH=\"${NATIVE_ARCH_ACTUAL:-${CURRENT_ARCH:-$(printf '%s' \"${ARCHS}\" | awk '{print $1}')}}\"\nHEADER_DIR=\"${PROJECT_DIR}/packages/HardwareKit/Sources/AppleSMCBridge/include\"\nBRIDGING_HEADER=\"${PROJECT_DIR}/apps/FanPilotDaemon/Sources/FanPilotDaemon-Bridging-Header.h\"\nC_SOURCE=\"${PROJECT_DIR}/packages/HardwareKit/Sources/AppleSMCBridge/AppleSMCBridge.c\"\nPRODUCT_PATH=\"${TARGET_BUILD_DIR}/${EXECUTABLE_NAME}\"\nOBJECT_ROOT=\"${TARGET_TEMP_DIR}/daemon-objects\"\nC_OBJECT=\"${OBJECT_ROOT}/AppleSMCBridge.o\"\n\nmkdir -p \"${OBJECT_ROOT}\" \"${TARGET_BUILD_DIR}\"\n\n\"${CLANG}\"   -arch \"${TARGET_ARCH}\"   -isysroot \"${SDKROOT}\"   -I \"${HEADER_DIR}\"   -c \"${C_SOURCE}\"   -o \"${C_OBJECT}\"\n\n\"${SWIFTC}\"   -target \"${TARGET_ARCH}-apple-macos${MACOSX_DEPLOYMENT_TARGET}\"   -sdk \"${SDKROOT}\"   -swift-version 6   -module-name \"${PRODUCT_MODULE_NAME}\"   -import-objc-header \"${BRIDGING_HEADER}\"   -I \"${HEADER_DIR}\"   -Xcc -I -Xcc \"${HEADER_DIR}\"   -F \"${BUILT_PRODUCTS_DIR}\"   -framework IOKit   -framework CoreFoundation   -o \"${PRODUCT_PATH}\"   \"${PROJECT_DIR}/apps/FanPilotDaemon/Sources/main.swift\" \"${PROJECT_DIR}/apps/FanPilotDaemon/Sources/FanPilotDaemonService.swift\" \"${PROJECT_DIR}/packages/CoreKit/Sources/CoreKit/Models/DomainTypes.swift\" \"${PROJECT_DIR}/packages/CoreKit/Sources/CoreKit/Policy/CoolingPolicy.swift\" \"${PROJECT_DIR}/packages/IPCBridge/Sources/IPCBridge/Client/FanPilotServiceClient.swift\" \"${PROJECT_DIR}/packages/IPCBridge/Sources/IPCBridge/Models/WireCoder.swift\" \"${PROJECT_DIR}/packages/IPCBridge/Sources/IPCBridge/Protocols/FanPilotXPCServiceProtocol.swift\" \"${PROJECT_DIR}/packages/SupportKit/Sources/SupportKit/Config/AppConfigStore.swift\" \"${PROJECT_DIR}/packages/SupportKit/Sources/SupportKit/Flags/FeatureFlags.swift\" \"${PROJECT_DIR}/packages/SupportKit/Sources/SupportKit/Localization/AppLocalization.swift\" \"${PROJECT_DIR}/packages/SupportKit/Sources/SupportKit/Logging/FanPilotLogger.swift\" \"${PROJECT_DIR}/packages/SupportKit/Sources/SupportKit/Mocks/MockDataFactory.swift\" \"${PROJECT_DIR}/packages/SupportKit/Sources/SupportKit/Presentation/FanPilotPresentation.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Bridge/AppleSMCBridgeAdapter.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Controllers/AppleSiliconFanController.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Protocols/HardwareProtocols.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Providers/IORegProvider.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Providers/PowerMetricsProvider.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Providers/PrivateSMCProvider.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Runtime/HardwareProfileRegistry.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Runtime/MonitoringRuntime.swift\" \"${PROJECT_DIR}/packages/HardwareKit/Sources/HardwareKit/Runtime/ProcessRunner.swift\"   \"${C_OBJECT}\"\n\nchmod 755 \"${PRODUCT_PATH}\"\n\nif [ \"${CODE_SIGNING_ALLOWED:-NO}\" = \"YES\" ] && [ -n \"${EXPANDED_CODE_SIGN_IDENTITY:-}\" ]; then\n  /usr/bin/codesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY}\" --timestamp=none \"${PRODUCT_PATH}\"\nfi\n";
+  			showEnvVarsInLog = 0;
+  		};
+  /* End PBXShellScriptBuildPhase section */
+
+  /* Begin PBXResourcesBuildPhase section */
+  		A10000000000000000000012 /* Resources */ = {
+  			isa = PBXResourcesBuildPhase;
+  			buildActionMask = 2147483647;
+  			files = (
+  				A1000000000000000000005B /* Assets.xcassets in Resources */,
+				A1000000000000000000005C /* Localizations.json in Resources */,
+  			);
+  			runOnlyForDeploymentPostprocessing = 0;
+  		};
+  /* End PBXResourcesBuildPhase section */
+
+  /* Begin PBXSourcesBuildPhase section */
+  		A10000000000000000000011 /* Sources */ = {
+  			isa = PBXSourcesBuildPhase;
+  			buildActionMask = 2147483647;
+  			files = (
+  				A1000000000000000000004A /* FanPilotApp.swift in Sources */,
+				A1000000000000000000004B /* FanPilotDashboardViewModel.swift in Sources */,
+				A1000000000000000000004C /* SettingsWindowView.swift in Sources */,
+				A1000000000000000000004D /* StatusMenuContentView.swift in Sources */,
+				A1000000000000000000004E /* DomainTypes.swift in Sources */,
+				A1000000000000000000004F /* CoolingPolicy.swift in Sources */,
+				A10000000000000000000050 /* FanPilotServiceClient.swift in Sources */,
+				A10000000000000000000051 /* WireCoder.swift in Sources */,
+				A10000000000000000000052 /* FanPilotXPCServiceProtocol.swift in Sources */,
+				A10000000000000000000053 /* AppConfigStore.swift in Sources */,
+				A10000000000000000000054 /* FeatureFlags.swift in Sources */,
+				A10000000000000000000055 /* AppLocalization.swift in Sources */,
+				A10000000000000000000056 /* FanPilotLogger.swift in Sources */,
+				A10000000000000000000057 /* MockDataFactory.swift in Sources */,
+				A10000000000000000000058 /* FanPilotPresentation.swift in Sources */,
+				A10000000000000000000059 /* Components.swift in Sources */,
+				A1000000000000000000005A /* FanPilotTheme.swift in Sources */,
+  			);
+  			runOnlyForDeploymentPostprocessing = 0;
+  		};
+  /* End PBXSourcesBuildPhase section */
+
+  /* Begin PBXTargetDependency section */
+  		A10000000000000000000016 /* PBXTargetDependency */ = {
+  			isa = PBXTargetDependency;
+  			target = A1000000000000000000000D /* FanPilotDaemon */;
+  			targetProxy = A10000000000000000000015 /* PBXContainerItemProxy */;
+  		};
+  /* End PBXTargetDependency section */
+
+  /* Begin XCBuildConfiguration section */
+  		A10000000000000000000019 /* Debug */ = {
+  			isa = XCBuildConfiguration;
+  			buildSettings = {
+  				ALWAYS_SEARCH_USER_PATHS = NO;
+  				ARCHS = arm64;
+  				COPY_PHASE_STRIP = NO;
+  				DEBUG_INFORMATION_FORMAT = dwarf;
+  				ENABLE_STRICT_OBJC_MSGSEND = YES;
+  				GCC_OPTIMIZATION_LEVEL = 0;
+  				MACOSX_DEPLOYMENT_TARGET = 15.0;
+  				ONLY_ACTIVE_ARCH = YES;
+  				SDKROOT = macosx;
+  				SWIFT_VERSION = 6.0;
+  			};
+  			name = Debug;
+  		};
+  		A1000000000000000000001A /* Release */ = {
+  			isa = XCBuildConfiguration;
+  			buildSettings = {
+  				ALWAYS_SEARCH_USER_PATHS = NO;
+  				ARCHS = arm64;
+  				COPY_PHASE_STRIP = NO;
+  				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+  				ENABLE_STRICT_OBJC_MSGSEND = YES;
+  				MACOSX_DEPLOYMENT_TARGET = 15.0;
+  				ONLY_ACTIVE_ARCH = YES;
+  				SDKROOT = macosx;
+  				SWIFT_COMPILATION_MODE = wholemodule;
+  				SWIFT_VERSION = 6.0;
+  			};
+  			name = Release;
+  		};
+  		A1000000000000000000001B /* Debug */ = {
+  			isa = XCBuildConfiguration;
+  			buildSettings = {
+  				ALWAYS_SEARCH_USER_PATHS = NO;
+  				ARCHS = arm64;
+  				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+  				CODE_SIGN_IDENTITY = "$(FANPILOT_CODE_SIGN_IDENTITY)";
+  				CODE_SIGN_STYLE = Manual;
+  				CURRENT_PROJECT_VERSION = 1;
+  				DEVELOPMENT_TEAM = "$(FANPILOT_DEVELOPMENT_TEAM)";
+  				FANPILOT_CODE_SIGN_IDENTITY = "Apple Development";
+  				FANPILOT_DEVELOPMENT_TEAM = "";
+  				GENERATE_INFOPLIST_FILE = NO;
+  				INFOPLIST_FILE = apps/FanPilotApp/Resources/Info.plist;
+  				LD_RUNPATH_SEARCH_PATHS = (
+  					"$(inherited)",
+  					"@executable_path/../Frameworks",
+  				);
+  				MACOSX_DEPLOYMENT_TARGET = 15.0;
+  				MARKETING_VERSION = 0.2.0;
+  				ONLY_ACTIVE_ARCH = YES;
+  				PRODUCT_BUNDLE_IDENTIFIER = com.combat.FanPilot;
+  				PRODUCT_NAME = FanPilot;
+  				SDKROOT = macosx;
+  				SWIFT_EMIT_LOC_STRINGS = YES;
+  				SWIFT_VERSION = 6.0;
+  			};
+  			name = Debug;
+  		};
+  		A1000000000000000000001C /* Release */ = {
+  			isa = XCBuildConfiguration;
+  			buildSettings = {
+  				ALWAYS_SEARCH_USER_PATHS = NO;
+  				ARCHS = arm64;
+  				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+  				CODE_SIGN_IDENTITY = "$(FANPILOT_CODE_SIGN_IDENTITY)";
+  				CODE_SIGN_STYLE = Manual;
+  				CURRENT_PROJECT_VERSION = 1;
+  				DEVELOPMENT_TEAM = "$(FANPILOT_DEVELOPMENT_TEAM)";
+  				FANPILOT_CODE_SIGN_IDENTITY = "Apple Development";
+  				FANPILOT_DEVELOPMENT_TEAM = "";
+  				GENERATE_INFOPLIST_FILE = NO;
+  				INFOPLIST_FILE = apps/FanPilotApp/Resources/Info.plist;
+  				LD_RUNPATH_SEARCH_PATHS = (
+  					"$(inherited)",
+  					"@executable_path/../Frameworks",
+  				);
+  				MACOSX_DEPLOYMENT_TARGET = 15.0;
+  				MARKETING_VERSION = 0.2.0;
+  				ONLY_ACTIVE_ARCH = YES;
+  				PRODUCT_BUNDLE_IDENTIFIER = com.combat.FanPilot;
+  				PRODUCT_NAME = FanPilot;
+  				SDKROOT = macosx;
+  				SWIFT_EMIT_LOC_STRINGS = YES;
+  				SWIFT_VERSION = 6.0;
+  			};
+  			name = Release;
+  		};
+  		A1000000000000000000001D /* Debug */ = {
+  			isa = XCBuildConfiguration;
+  			buildSettings = {
+  				ALWAYS_SEARCH_USER_PATHS = NO;
+  				ARCHS = arm64;
+  				CODE_SIGN_IDENTITY = "$(FANPILOT_CODE_SIGN_IDENTITY)";
+  				CODE_SIGN_STYLE = Manual;
+  				CURRENT_PROJECT_VERSION = 1;
+  				DEVELOPMENT_TEAM = "$(FANPILOT_DEVELOPMENT_TEAM)";
+  				FANPILOT_CODE_SIGN_IDENTITY = "Apple Development";
+  				FANPILOT_DEVELOPMENT_TEAM = "";
+  				GENERATE_INFOPLIST_FILE = NO;
+  				HEADER_SEARCH_PATHS = (
+  					"$(inherited)",
+  					"$(PROJECT_DIR)/packages/HardwareKit/Sources/AppleSMCBridge/include",
+  				);
+  				INFOPLIST_FILE = apps/FanPilotDaemon/Resources/Info.plist;
+  				MACOSX_DEPLOYMENT_TARGET = 15.0;
+  				MARKETING_VERSION = 0.2.0;
+  				ONLY_ACTIVE_ARCH = YES;
+  				OTHER_LDFLAGS = (
+  					"$(inherited)",
+  					"-framework",
+  					"IOKit",
+  					"-framework",
+  					"CoreFoundation",
+  				);
+  				PRODUCT_BUNDLE_IDENTIFIER = com.combat.FanPilot.daemon;
+  				PRODUCT_NAME = FanPilotDaemon;
+  				SDKROOT = macosx;
+  				SKIP_INSTALL = YES;
+  				SWIFT_OBJC_BRIDGING_HEADER = apps/FanPilotDaemon/Sources/FanPilotDaemon-Bridging-Header.h;
+  				SWIFT_VERSION = 6.0;
+  			};
+  			name = Debug;
+  		};
+  		A1000000000000000000001E /* Release */ = {
+  			isa = XCBuildConfiguration;
+  			buildSettings = {
+  				ALWAYS_SEARCH_USER_PATHS = NO;
+  				ARCHS = arm64;
+  				CODE_SIGN_IDENTITY = "$(FANPILOT_CODE_SIGN_IDENTITY)";
+  				CODE_SIGN_STYLE = Manual;
+  				CURRENT_PROJECT_VERSION = 1;
+  				DEVELOPMENT_TEAM = "$(FANPILOT_DEVELOPMENT_TEAM)";
+  				FANPILOT_CODE_SIGN_IDENTITY = "Apple Development";
+  				FANPILOT_DEVELOPMENT_TEAM = "";
+  				GENERATE_INFOPLIST_FILE = NO;
+  				HEADER_SEARCH_PATHS = (
+  					"$(inherited)",
+  					"$(PROJECT_DIR)/packages/HardwareKit/Sources/AppleSMCBridge/include",
+  				);
+  				INFOPLIST_FILE = apps/FanPilotDaemon/Resources/Info.plist;
+  				MACOSX_DEPLOYMENT_TARGET = 15.0;
+  				MARKETING_VERSION = 0.2.0;
+  				ONLY_ACTIVE_ARCH = YES;
+  				OTHER_LDFLAGS = (
+  					"$(inherited)",
+  					"-framework",
+  					"IOKit",
+  					"-framework",
+  					"CoreFoundation",
+  				);
+  				PRODUCT_BUNDLE_IDENTIFIER = com.combat.FanPilot.daemon;
+  				PRODUCT_NAME = FanPilotDaemon;
+  				SDKROOT = macosx;
+  				SKIP_INSTALL = YES;
+  				SWIFT_OBJC_BRIDGING_HEADER = apps/FanPilotDaemon/Sources/FanPilotDaemon-Bridging-Header.h;
+  				SWIFT_VERSION = 6.0;
+  			};
+  			name = Release;
+  		};
+  /* End XCBuildConfiguration section */
+
+  /* Begin XCConfigurationList section */
+  		A1000000000000000000001F /* Build configuration list for PBXNativeTarget "FanPilotApp" */ = {
+  			isa = XCConfigurationList;
+  			buildConfigurations = (
+  				A1000000000000000000001B /* Debug */,
+  				A1000000000000000000001C /* Release */,
+  			);
+  			defaultConfigurationIsVisible = 0;
+  			defaultConfigurationName = Release;
+  		};
+  		A10000000000000000000020 /* Build configuration list for PBXNativeTarget "FanPilotDaemon" */ = {
+  			isa = XCConfigurationList;
+  			buildConfigurations = (
+  				A1000000000000000000001D /* Debug */,
+  				A1000000000000000000001E /* Release */,
+  			);
+  			defaultConfigurationIsVisible = 0;
+  			defaultConfigurationName = Release;
+  		};
+  		A10000000000000000000021 /* Build configuration list for PBXProject "FanPilot" */ = {
+  			isa = XCConfigurationList;
+  			buildConfigurations = (
+  				A10000000000000000000019 /* Debug */,
+  				A1000000000000000000001A /* Release */,
+  			);
+  			defaultConfigurationIsVisible = 0;
+  			defaultConfigurationName = Release;
+  		};
+  /* End XCConfigurationList section */
+  	};
+  	rootObject = A1000000000000000000000E /* Project object */;
+  }
